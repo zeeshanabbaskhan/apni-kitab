@@ -1,0 +1,123 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 330 40% 98%;
+    --foreground: 320 30% 15%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 320 30% 15%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 320 30% 15%;
+
+    --primary: 340 75% 65%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 280 60% 80%;
+    --secondary-foreground: 320 30% 15%;
+
+    --muted: 330 35% 95%;
+    --muted-foreground: 320 15% 45%;
+
+    --accent: 15 75% 75%;
+    --accent-foreground: 320 30% 15%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 330 30% 90%;
+    --input: 330 30% 92%;
+    --ring: 340 75% 65%;
+
+    --radius: 1rem;
+    
+    --gradient-primary: linear-gradient(135deg, hsl(340 75% 75%), hsl(280 65% 75%));
+    --gradient-soft: linear-gradient(180deg, hsl(330 40% 98%), hsl(280 40% 96%));
+    --gradient-accent: linear-gradient(90deg, hsl(340 75% 80%), hsl(15 75% 80%));
+    
+    --shadow-soft: 0 4px 20px hsl(340 50% 85% / 0.3);
+    --shadow-glow: 0 0 30px hsl(340 75% 75% / 0.2);
+    
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 320 25% 12%;
+    --foreground: 330 30% 95%;
+
+    --card: 320 20% 15%;
+    --card-foreground: 330 30% 95%;
+
+    --popover: 320 20% 15%;
+    --popover-foreground: 330 30% 95%;
+
+    --primary: 340 70% 60%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 280 50% 40%;
+    --secondary-foreground: 330 30% 95%;
+
+    --muted: 320 20% 20%;
+    --muted-foreground: 320 15% 65%;
+
+    --accent: 15 70% 60%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 50%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 320 20% 25%;
+    --input: 320 20% 25%;
+    --ring: 340 70% 60%;
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-poppins;
+    font-feature-settings: "kern" 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  
+  .font-urdu {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    direction: rtl;
+    text-align: right;
+  }
+}
